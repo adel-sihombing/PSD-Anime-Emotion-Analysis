@@ -5,11 +5,12 @@ This project focuses on analyzing and identifying emotional characteristics in a
 
 The acoustic features include RMS Energy, Fundamental Frequency (F0), Zero-Crossing Rate (ZCR), LPCC, and MFCC. The results from the anime voice dataset are then compared with the RAVDESS dataset.
 
-## Datasets
-- **Anime Voice Dataset:** 20 MP3 audio samples categorized into four emotions: angry, sad, happy, and neutral.
-- **RAVDESS Dataset:** 80 WAV audio samples used for comparison.
+ ## Dataset
 
- The datasets can be accessed through [Google Drive] (https://drive.google.com/drive/folders/1WZbSAmTvo_qbvTznVlrFzKBpa-d08oIN?usp=sharing) and the [official RAVDESS source](https://zenodo.org/records/1188976).
+- **Anime Dataset:** 20 MP3 audio samples categorized into four emotions: angry, sad, happy, and neutral.
+- **RAVDESS Dataset:** 80 WAV audio samples used as a comparison dataset.
+
+The datasets can be accessed through [Google Drive](https://drive.google.com/drive/folders/1WZbSAmTvo_qbvTznVlrFzKBpa-d08oIN?usp=sharing) and the [official RAVDESS source](https://zenodo.org/records/1188976).
 
 ## Methodology
 1. Audio preprocessing.
